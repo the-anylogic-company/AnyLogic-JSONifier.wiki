@@ -9,6 +9,8 @@ The function annotations follow the format: `<return_type> <name>(<argument_type
 
 # (from object) To JSON functions
 
+ℹ There is one "toJson" function that at least expects any object to convert to a JSON string. There are 4 variants of arguments, depending on whether you want "pretty printing" and/or if you want the output returned directly or written to a file.
+
 ## `String toJson(Object object)`
 
 Converts the given object to JSON.<br> AnyLogic types have an implementation customized by this library.<br>
@@ -43,6 +45,8 @@ Converts the given object to JSON and write it to a file (it will overwrite if i
    * `file` — The path to the desired JSON output file; can be relative to the working directory
 
 # From JSON (to object) functions
+
+ℹ There are 3 named functions - "fromJson", "fromAgentJson", and "fromPopulationJson" - depending on whether converting to a standard Java type, single agent, or population of agents (respectively). All expect as input a JSON reference (String with JSON content or file reference) and the output type. Each have variants for customizing the reference within the JSON (i.e., [JSON pointers](https://gregsdennis.github.io/Manatee.Json/usage/pointer.html)) or, for the agent/population functions, whether you want the agent/population directly returned or added to an existing population.
 
 ## `T fromJson(String json, Class<T> clazz)`
 
@@ -255,7 +259,7 @@ fromPopulationJson("person_data.json", "/options", Person.class, peoplePop);
 
 # Helper functions
 
-(General purpose; used by the library and available to end users for convenience)
+ℹ These are general purpose functions used by the library and available to end users for convenience.
 
 ## `String readFile(String file)`
 
