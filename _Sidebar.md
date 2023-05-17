@@ -1,5 +1,5 @@
 ### Pages
-* [Overview][overview]
+* [Overview][home]
 * Setup...
    * [In AnyLogic][setup_anylogic]
    * [In other applications][setup_external]
@@ -9,7 +9,7 @@
    * [Helper][funcs_helper]
 * [About the filter][filter]
 
-[overview]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki/Overview
+[home]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki
 [setup_anylogic]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki/Setup#setup-in-an-anylogic-environment
 [setup_external]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki/Setup#setup-in-an-externalprogrammatic-environment
 [funcs]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki/Functions
