@@ -22,7 +22,7 @@ Both modes operate based on an "OR" condition, meaning you only have to make the
 
 When converting agents/populations to JSON, all public fields/objects within each agent are checked against the filter before potentially being outputted to the JSON.
 
-![image](https://github.com/t-wolfeadam/AnyLogic-JSONifier/assets/40703071/58f50505-1a65-4c33-a383-0fd273c82a8f)
+![image](https://github.com/the-anylogic-company/AnyLogic-JSONifier/assets/40703071/58f50505-1a65-4c33-a383-0fd273c82a8f)
 
 # More Information
 

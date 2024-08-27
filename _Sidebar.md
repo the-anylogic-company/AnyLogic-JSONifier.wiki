@@ -9,11 +9,11 @@
    * [Helper][funcs_helper]
 * [About the filter][filter]
 
-[home]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki
-[setup_anylogic]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki/Setup#setup-in-an-anylogic-environment
-[setup_external]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki/Setup#setup-in-an-externalprogrammatic-environment
-[funcs]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki/Functions
-[funcs_tojson]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki/Functions#from-object-to-json-functions
-[funcs_fromjson]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki/Functions#from-json-to-object-functions
-[funcs_helper]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki/Functions#helper-functions
-[filter]: https://github.com/t-wolfeadam/AnyLogic-JSONifier/wiki/Filter
+[home]: https://github.com/the-anylogic-company/AnyLogic-JSONifier/wiki
+[setup_anylogic]: https://github.com/the-anylogic-company/AnyLogic-JSONifier/wiki/Setup#setup-in-an-anylogic-environment
+[setup_external]: https://github.com/the-anylogic-company/AnyLogic-JSONifier/wiki/Setup#setup-in-an-externalprogrammatic-environment
+[funcs]: https://github.com/the-anylogic-company/AnyLogic-JSONifier/wiki/Functions
+[funcs_tojson]: https://github.com/the-anylogic-company/AnyLogic-JSONifier/wiki/Functions#from-object-to-json-functions
+[funcs_fromjson]: https://github.com/the-anylogic-company/AnyLogic-JSONifier/wiki/Functions#from-json-to-object-functions
+[funcs_helper]: https://github.com/the-anylogic-company/AnyLogic-JSONifier/wiki/Functions#helper-functions
+[filter]: https://github.com/the-anylogic-company/AnyLogic-JSONifier/wiki/Filter
