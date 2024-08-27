@@ -5,7 +5,7 @@
     - Further details for adding a custom AnyLogic library are described in the AnyLogic Help article, ["Managing Libraries"](https://anylogic.help/advanced/libraries/managing-libraries.html#managing-libraries)
 3. Afterwards, you should see a new tab in your AnyLogic palette, as shown below:
 
-![Object in Palette](https://github.com/the-anylogic-company/AnyLogic-JSONifier/assets/40703071/b70d9bb1-0bc1-462a-b8d7-f05be2d9e00c)
+![Object in Palette](images/239032727-b70d9bb1-0bc1-462a-b8d7-f05be2d9e00c.png)
 
 4. Drag the “Jsonifier” object into an existing model. With the object selected, there are _**optional**_ parameters you can modify to configure the filter. This is discussed further in the Filter wiki page.
 	
